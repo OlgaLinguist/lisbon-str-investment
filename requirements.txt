@@ -1,0 +1,8 @@
+# Python 3.12 — pinned versions of the working environment (20 Dec 2026)
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+openpyxl==3.1.5
+jupyterlab==4.7.0
+nbconvert==7.18.0
+ipykernel==7.4.0
